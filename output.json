@@ -1,0 +1,74 @@
+[
+  {
+    "transaction": "WHITE HANGING HEART T-LIGHT HOLDER",
+    "predicted_category": "home_decor",
+    "reasoning_steps": [
+      "Step 1: Matched keyword(s) in rule for 'home_decor'"
+    ]
+  },
+  {
+    "transaction": "RED WOOLLY HOTTIE WHITE HEART",
+    "predicted_category": "gifts",
+    "reasoning_steps": [
+      "Step 1: Matched keyword(s) in rule for 'gifts'"
+    ]
+  },
+  {
+    "transaction": "SET 7 BABUSHKA NESTING BOXES",
+    "predicted_category": "gifts",
+    "reasoning_steps": [
+      "Step 1: Matched keyword(s) in rule for 'gifts'"
+    ]
+  },
+  {
+    "transaction": "HAND WARMER UNION JACK",
+    "predicted_category": "similar_products",
+    "reasoning_steps": [
+      "Step 1: No rule matched.",
+      "Step 2: Used embedding-based similarity search.",
+      "Step 3: Predicted 'similar_products' from similarity pattern."
+    ]
+  },
+  {
+    "transaction": "ASSORTED COLOUR BIRD ORNAMENT",
+    "predicted_category": "gifts",
+    "reasoning_steps": [
+      "Step 1: Matched keyword(s) in rule for 'gifts'"
+    ]
+  },
+  {
+    "transaction": "PAPER CHAIN KIT 50\u00e2\u20ac\u2122S CHRISTMAS",
+    "predicted_category": "gifts",
+    "reasoning_steps": [
+      "Step 1: Matched keyword(s) in rule for 'gifts'"
+    ]
+  },
+  {
+    "transaction": "WOODEN PICTURE FRAME WHITE FINISH",
+    "predicted_category": "home_decor",
+    "reasoning_steps": [
+      "Step 1: Matched keyword(s) in rule for 'home_decor'"
+    ]
+  },
+  {
+    "transaction": "JUMBO BAG PINK POLKADOT",
+    "predicted_category": "gifts",
+    "reasoning_steps": [
+      "Step 1: Matched keyword(s) in rule for 'gifts'"
+    ]
+  },
+  {
+    "transaction": "LUNCH BOX WITH CUTLERY SET",
+    "predicted_category": "gifts",
+    "reasoning_steps": [
+      "Step 1: Matched keyword(s) in rule for 'gifts'"
+    ]
+  },
+  {
+    "transaction": "CHRISTMAS TREE DECORATION SET",
+    "predicted_category": "gifts",
+    "reasoning_steps": [
+      "Step 1: Matched keyword(s) in rule for 'gifts'"
+    ]
+  }
+]
